@@ -30,7 +30,7 @@ The specification forsees the use of extended attributes. For a good traceablity
 
 * The name.
 * The validity range (version/since from/to)
-* The scope of its usage ('Interface', 'Operation', 'Method', ...).
+* The scope of its usage ('Interface', 'Operation', 'Attribute', ...).
 * The allowed values.
 * The default value: (what happens what this attribute is not set).
 * A reference to the documentation or the 'JSXXX' class where this is used in practise.
@@ -40,3 +40,17 @@ The specification forsees the use of extended attributes. For a good traceablity
 
 Any extended attributes that are used will be documented in the following pages:
 
+* on Interface
+
+  * [classname](https://github.com/nidium/IDL/wiki/Attribute:-classname)
+  * [headerfile](https://github.com/nidium/IDL/wiki/Attribute:-headerfile)
+  * [exposed](https://github.com/nidium/IDL/wiki/Attribute:-exposed)
+  * [implementedas](https://github.com/nidium/IDL/wiki/Attribute:-implementedas)
+
+* on Attribute
+
+    * [alias](https://github.com/nidium/IDL/wiki/Attribute:-alias)
+
+* on Operation
+
+  * None
