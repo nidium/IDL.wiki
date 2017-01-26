@@ -6,7 +6,8 @@
 * Allowed value: string with the operation name (e.g. 'log')
 * Rationale: Some functions are present to the userprogram under more than one name, to avoid double work, confusing documentation, and strive for a smaller code base an alias can be used.
 * Reference: 'console.error', 'console.info', 'console.warn'
-* Example
+
+# Example
 
 ## IDL
 
