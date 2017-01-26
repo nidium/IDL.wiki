@@ -4,6 +4,7 @@
 * Since: draft
 * Usage on: 'Interface'
 * Allowed value:  string with the exposed classname
+* Rationale: the javascript classname can deviatie from the interface name.
 * Default value: if this is not set, it is equivalent to the name of the interface name
 * Reference: 'Socket'
 * Example:
