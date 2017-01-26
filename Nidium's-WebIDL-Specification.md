@@ -49,8 +49,8 @@ Any extended attributes that are used will be documented in the following pages:
 
 * on Attribute
 
-    * [alias](https://github.com/nidium/IDL/wiki/Attribute:-alias)
+  * None
 
 * on Operation
 
-  * None
+  * [alias](https://github.com/nidium/IDL/wiki/Attribute:-alias)
