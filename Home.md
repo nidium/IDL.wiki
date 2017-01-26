@@ -54,4 +54,4 @@ Due to the many classes, a step by step approach will be taken:
 ## Spec
 
 Status: Draft
-Link: [Specification for WebIDL](https://github.com/nidium/IDL/wiki/Specification)
+Link: [Nidium WebIDL spec](https://github.com/nidium/IDL/wiki/Nidium%27s-WebIDL-Specification)
