@@ -8,7 +8,7 @@
 * Reference: 'console.error', 'console.info', 'console.warn'
 * Example
 
-# IDL
+## IDL
 
 ```idl
 [] interface Console {
